@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Inter", sans-serif;
+    background-color: #090512;
+    color: #f8fafc;
+    margin: 0;
+  }
+}
+
+.glass-card {
+  background: rgba(24, 14, 43, 0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(216, 180, 254, 0.16);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #fff, #e879f9, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(168, 85, 247, 0.28), transparent 45%),
+    radial-gradient(circle at 82% 18%, rgba(236, 72, 153, 0.24), transparent 42%);
+}
